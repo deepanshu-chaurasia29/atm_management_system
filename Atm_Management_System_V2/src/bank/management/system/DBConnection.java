@@ -9,7 +9,7 @@ public class DBConnection {
 
     private static final String URL = "jdbc:mysql://localhost:3306/atmmanagementsystem";
     private static final String USER = "root";
-    private static final String PASSWORD = "S/0bnmanju...2003";
+    private static final String PASSWORD = "your_password_here";
 
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(URL, USER, PASSWORD);
